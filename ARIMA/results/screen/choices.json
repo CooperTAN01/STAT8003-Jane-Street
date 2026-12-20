@@ -1,0 +1,16 @@
+{
+  "delay": {
+    "window": 60,
+    "trend": "c",
+    "weighted_R2": -0.0003434412697549405,
+    "screen_model": "MA20",
+    "criterion": "pooled development weighted squared error; all39 assets,15dates; ARMA11 and MA20"
+  },
+  "immediate": {
+    "window": 60,
+    "trend": "c",
+    "weighted_R2": 0.825984240254342,
+    "screen_model": "MA20",
+    "criterion": "pooled development weighted squared error; all39 assets,15dates; ARMA11 and MA20"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "fitted_models": 224,
+  "successful_diagnostics": 224,
+  "LB_all_pass": 0,
+  "JB_reject": 224,
+  "ARCH_reject": 224,
+  "ADF_reject": 224,
+  "KPSS_reject": 47,
+  "training_last_date": 1529,
+  "test_data_used": false,
+  "note": "includes base and overparameterized models; significance sensitive to large samples and misspecification; no claim of fully adequate model"
+}

@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-11-26T02:38:38.569773",
+  "scope": "prediction intervals only; no parameter or point-prediction changes",
+  "reason": "Statsmodels low-memory result omitted refit-day out-of-sample forecast covariance; explicitly propagate terminal Kalman covariance",
+  "frozen_source_hashes": {
+    "core.py": "7c5a1eeff3576d9d9fd797bb9ab5453d2be49b10690eb928f5d1a2c5641736e5",
+    "analysis_stage.py": "7ae4356b40bbc4bfb9c360b218dd43b4ad9ebca14576eaba52c618ef08f861eb",
+    "final_stage.py": "772299ecb00921e2f615715300f1cf2050d7041d982789d4661902832a10a48b",
+    "run_experiment.py": "094c4aa28c03d6a77e81312e58ed918e46432a0de6b6e6db1a4f5ec3fa440208",
+    "check_protocol.py": "bc08c933d3b5d04e1a10c5b17e463c27ee7f52340a6941850aa1eed259da0a51"
+  },
+  "current_source_hashes": {
+    "analysis_stage.py": "7ae4356b40bbc4bfb9c360b218dd43b4ad9ebca14576eaba52c618ef08f861eb",
+    "audit_stage.py": "76949008597ffb552b2148e6e4f0d255adde8710f2e450372106af20602d9846",
+    "check_protocol.py": "bc08c933d3b5d04e1a10c5b17e463c27ee7f52340a6941850aa1eed259da0a51",
+    "core.py": "cbb15bd687fc7622f5a95da94288499a1b44e1f04df08ac84cbda1df79834144",
+    "diagnostics_stage.py": "e5a5da8ae7973ecb506c24e2080f704bd8e509bc7609fccb19029eeef4e98621",
+    "final_stage.py": "772299ecb00921e2f615715300f1cf2050d7041d982789d4661902832a10a48b",
+    "high_order.py": "28bc4fc01f0f0a30ebd69afdbbb54e44b469b7624e899b4cc739fa05e373a8f3",
+    "plus_analysis.py": "911c985aeab9c3e0f490ff38a2cc7b5fe0109012162563c22302866e2c7c3827",
+    "repair_intervals.py": "26e2269c166b6abbeb1b2f4c2336ccd4889de8276b989bd8d6b2a6504c49100d",
+    "report_stage.py": "7c677633fff9ff8fdf03c7be81c410645623d4bd92a254200d625b4c02a5dada",
+    "run_experiment.py": "094c4aa28c03d6a77e81312e58ed918e46432a0de6b6e6db1a4f5ec3fa440208",
+    "run_pipeline.py": "128f888e9d1e779ba9761d9db98ef611af09e39003d6250f78396c6997425b72"
+  },
+  "frozen_protocol_unchanged": true,
+  "original_sources": "provenance/before_interval_fix",
+  "reporting_note": "Clarified diagnostic sample size, error change direction, fixed-ten-step comparison and interval-only repair."
+}

@@ -1,0 +1,3 @@
+regime,low_order_best_R2,expanded_selected_R2,weighted_error_reduction,assets_selected_better_than_best_low_order,scope
+delay,0.0010028657867786617,0.0011895520978842944,0.00018687372036629846,4,same selected window/trend and same 30 development dates; development selection scores
+immediate,0.8187388191796329,0.8360157321784158,0.095315019578873,39,same selected window/trend and same 30 development dates; development selection scores

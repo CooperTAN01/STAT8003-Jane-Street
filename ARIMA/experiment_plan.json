@@ -1,0 +1,158 @@
+{
+  "development": [
+    0,
+    1529
+  ],
+  "sealed_test": [
+    1530,
+    1698
+  ],
+  "screen_origins": [
+    1160,
+    1320,
+    1480
+  ],
+  "structure_validation_origins": [
+    1160,
+    1200,
+    1320,
+    1360,
+    1480,
+    1500
+  ],
+  "days_per_origin": 5,
+  "symbols": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "screen_windows": [
+    10,
+    20,
+    60
+  ],
+  "screen_trends": [
+    "c",
+    "n"
+  ],
+  "screen_models": [
+    "ARMA11",
+    "MA20"
+  ],
+  "structure_candidates": {
+    "Mean": [
+      0,
+      0
+    ],
+    "AR1": [
+      1,
+      0
+    ],
+    "AR2": [
+      2,
+      0
+    ],
+    "MA1": [
+      0,
+      1
+    ],
+    "ARMA11": [
+      1,
+      1
+    ],
+    "ARMA21": [
+      2,
+      1
+    ],
+    "ARMA12": [
+      1,
+      2
+    ],
+    "MA19": [
+      0,
+      19
+    ],
+    "MA20": [
+      0,
+      20
+    ],
+    "MA25": [
+      0,
+      25
+    ],
+    "MA26": [
+      0,
+      26
+    ]
+  },
+  "optimizer": "low-order original Gaussian ML; high-order exact profiled Gaussian ML with checked Kalman likelihood",
+  "delayed_rule": "date d target labels not used before all date d predictions; previous dates allowed",
+  "immediate_rule": "causal one-step prior, previous current-date targets allowed, no smoothing",
+  "parameter_refit_days": 5,
+  "bootstrap": "paired moving date blocks length10, 1000 replicates",
+  "prediction_adjustment_grid": {
+    "state_alpha": [
+      0,
+      0.25,
+      0.5,
+      1
+    ],
+    "mean_beta": [
+      0,
+      0.5,
+      1
+    ]
+  },
+  "selection": "screen window/trend jointly with ARMA11 and MA20 globally per regime; order per asset; adjustment globally; development selection only",
+  "evaluation_status": "retrospective common re-evaluation; final dates previously inspected in earlier studies",
+  "interval_calibration": "per-asset within-day-band 95th absolute development error, descriptive empirical interval, no formal conformal guarantee",
+  "final_comparators": [
+    "Zero",
+    "TrainingMean",
+    "PreviousDaySameTime",
+    "LastPublishedValue",
+    "Phase1_ARMA11",
+    "Delayed_Selected",
+    "Delayed_Adjusted",
+    "Immediate_SameModel",
+    "Immediate_Selected",
+    "ImmediatePersistence"
+  ],
+  "final_no_tuning": true
+}

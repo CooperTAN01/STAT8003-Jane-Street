@@ -1,0 +1,4 @@
+comparison,method_a,method_b,R2_difference,bootstrap_low95,bootstrap_high95,note
+adjustment_effect,Delayed_Adjusted,Delayed_Selected,0.0006250014786302049,0.0003743641232414441,0.0008419863394689197,paired date-block difference; feedback effect is not a fair algorithm ranking
+feedback_effect_same_coefficients,Immediate_SameModel,Delayed_Selected,0.6682539905251403,0.6568435137618145,0.6803266255231,paired date-block difference; feedback effect is not a fair algorithm ranking
+retuning_effect_after_feedback_change,Immediate_Selected,Immediate_SameModel,0.17137781145503705,0.16649305949429116,0.17628295481474937,paired date-block difference; feedback effect is not a fair algorithm ranking

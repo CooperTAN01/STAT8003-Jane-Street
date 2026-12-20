@@ -1,0 +1,3476 @@
+{
+  "created_at": "2026-11-26T01:11:45.096636",
+  "status": "configuration_frozen_for_common_re_evaluation",
+  "final_dates_previously_inspected": true,
+  "test_date_ids": [
+    1530,
+    1698
+  ],
+  "refit_every_calendar_date_ids": 5,
+  "update_state_every_date": true,
+  "selected_dynamic_models": [
+    {
+      "regime": "delay",
+      "symbol_id": 0,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.003640100281755654,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 1,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.00039945416502051856,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 2,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.0005422958519818444,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 3,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.0013564121455342804,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 4,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.00022334860434214399,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 5,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.005681391003175995,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 6,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.0012554555461155026,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 7,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.00010448141169083769,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 8,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.0026022800046713312,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 9,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.010046113539147972,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 10,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.000358674772548806,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 11,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.0002687856504843822,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 12,
+      "window": 60,
+      "trend": "c",
+      "model": "AR1",
+      "candidate": "w60_c_AR1",
+      "p": 1,
+      "q": 0,
+      "validation_weighted_R2": 0.007301182727103339,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 13,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.0003677669139163786,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 14,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.0003296883619829938,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 15,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.001981631890607405,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 16,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.0024269846414189944,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 17,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.002648467318575154,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 18,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.001792298859847774,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 19,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.005767353944160947,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 20,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.0028473188355829793,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 21,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -3.280764627056065e-05,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 22,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.0008941278540322006,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 23,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.002143470606338127,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 24,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.0007633932454472747,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 25,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": -0.001514175517018268,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 26,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.00040784880164090875,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 27,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.0005788634682624139,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 28,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.0007786597044523447,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 29,
+      "window": 60,
+      "trend": "c",
+      "model": "AR2",
+      "candidate": "w60_c_AR2",
+      "p": 2,
+      "q": 0,
+      "validation_weighted_R2": 0.004648299397761235,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 30,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": -0.0023562652540241036,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 31,
+      "window": 60,
+      "trend": "c",
+      "model": "ARMA11",
+      "candidate": "w60_c_ARMA11",
+      "p": 1,
+      "q": 1,
+      "validation_weighted_R2": 0.002580757510026066,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 32,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.0001243165296384019,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 33,
+      "window": 60,
+      "trend": "c",
+      "model": "AR1",
+      "candidate": "w60_c_AR1",
+      "p": 1,
+      "q": 0,
+      "validation_weighted_R2": 0.0022091662110517163,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 34,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.0017766076010585774,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 35,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.0001535168553443711,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 36,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": -0.00043743146734187555,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 37,
+      "window": 60,
+      "trend": "c",
+      "model": "MA1",
+      "candidate": "w60_c_MA1",
+      "p": 0,
+      "q": 1,
+      "validation_weighted_R2": 0.00021110428159443195,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "delay",
+      "symbol_id": 38,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.004573725579959498,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 0,
+      "window": 60,
+      "trend": "c",
+      "model": "MA20",
+      "candidate": "w60_c_MA20",
+      "p": 0,
+      "q": 20,
+      "validation_weighted_R2": 0.8350054908637924,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 1,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8338574493545958,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 2,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8278401220117682,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 3,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8441186230348869,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 4,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8376213271939605,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 5,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.827975939042176,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 6,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8476676932687037,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 7,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8223344473936163,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 8,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8307623932152239,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 9,
+      "window": 60,
+      "trend": "c",
+      "model": "MA25",
+      "candidate": "w60_c_MA25",
+      "p": 0,
+      "q": 25,
+      "validation_weighted_R2": 0.8752959540843424,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 10,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8014660436536639,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 11,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8301155227615086,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 12,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8248439032266642,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 13,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8400492333183649,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 14,
+      "window": 60,
+      "trend": "c",
+      "model": "MA20",
+      "candidate": "w60_c_MA20",
+      "p": 0,
+      "q": 20,
+      "validation_weighted_R2": 0.8535221444321118,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 15,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8449604994633237,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 16,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8352119079699338,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 17,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8376929275604369,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 18,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8529797300051373,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 19,
+      "window": 60,
+      "trend": "c",
+      "model": "MA25",
+      "candidate": "w60_c_MA25",
+      "p": 0,
+      "q": 25,
+      "validation_weighted_R2": 0.8460695355637924,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 20,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8278950439610955,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 21,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8467589730312308,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 22,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8462845248993797,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 23,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8131858503430028,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 24,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8457800947652826,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 25,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8285163798591753,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 26,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8286100206747634,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 27,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8621653119264221,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 28,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8444984502358747,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 29,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8346017474721408,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 30,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.820876659107522,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 31,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8369870582814766,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 32,
+      "window": 60,
+      "trend": "c",
+      "model": "MA25",
+      "candidate": "w60_c_MA25",
+      "p": 0,
+      "q": 25,
+      "validation_weighted_R2": 0.8355204768408098,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 33,
+      "window": 60,
+      "trend": "c",
+      "model": "MA25",
+      "candidate": "w60_c_MA25",
+      "p": 0,
+      "q": 25,
+      "validation_weighted_R2": 0.8166031983594184,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 34,
+      "window": 60,
+      "trend": "c",
+      "model": "MA20",
+      "candidate": "w60_c_MA20",
+      "p": 0,
+      "q": 20,
+      "validation_weighted_R2": 0.8063458736097673,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 35,
+      "window": 60,
+      "trend": "c",
+      "model": "MA25",
+      "candidate": "w60_c_MA25",
+      "p": 0,
+      "q": 25,
+      "validation_weighted_R2": 0.8392105776622991,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 36,
+      "window": 60,
+      "trend": "c",
+      "model": "MA20",
+      "candidate": "w60_c_MA20",
+      "p": 0,
+      "q": 20,
+      "validation_weighted_R2": 0.8226250901200864,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 37,
+      "window": 60,
+      "trend": "c",
+      "model": "MA20",
+      "candidate": "w60_c_MA20",
+      "p": 0,
+      "q": 20,
+      "validation_weighted_R2": 0.8389935354783278,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    },
+    {
+      "regime": "immediate",
+      "symbol_id": 38,
+      "window": 60,
+      "trend": "c",
+      "model": "MA19",
+      "candidate": "w60_c_MA19",
+      "p": 0,
+      "q": 19,
+      "validation_weighted_R2": 0.8165694451383123,
+      "selection": "dynamic models only; within0.05%of minimum WSE prefer lower order"
+    }
+  ],
+  "adjustment": {
+    "alpha_state": 1.0,
+    "beta_mean": 0.5,
+    "formula": "beta*mu + alpha*(raw_delayed_forecast-mu)",
+    "meaning": "alpha=0 removes yesterday short-term state; beta=0 removes estimated mean; both0 yields Zero exactly"
+  },
+  "interval_calibration": [
+    {
+      "symbol_id": 0,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.2649477291852245,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 0,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.5182593013159917,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 0,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.2633384512824701,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 0,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.5656977015954905,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 0,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.1420605311170222,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 0,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.936526852846145,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 0,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5405674159526819,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 0,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6685533404350279,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.951953276759016,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.740760659868827,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.4557804582873353,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.470009626308456,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.4595643769949689,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9605503022670746,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5688001874834295,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 1,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6179370075464237,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.98135006648954,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.6333780404413116,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.6759304920909923,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.8166854789247708,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.7064449675381184,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0335162192583083,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6599461182951923,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 2,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7581117957830429,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.997539948672056,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.4543676229426614,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.847171775251623,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.5443336428143075,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.7133776783943189,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.2255770564079282,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.665724928677082,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 3,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6314999788999556,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.560517358174548,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.194686640379949,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.8324379834230058,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.109629454324022,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.9287232398986818,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.2177002221345874,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7201646082103252,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 4,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.8207712396979332,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.887247550953181,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.0510753938928192,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.5262182960141217,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.7055451035121223,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.583745567593725,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0474341481924052,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6392828673124313,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 5,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6843285113573074,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.61030245330185,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 4.087978475331329,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 2.0524034425616264,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.1906801830918985,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.7778374221175912,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.2264881521463384,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7797698482871039,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 6,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.8395921003073453,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.2701913862489174,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.327664122823624,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.532584561216936,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.7304336413508281,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.4361559338402003,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9423445180058477,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6185750253498554,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 7,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.749861553311348,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.4635120093822485,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.2580160883953795,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.729372296170911,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.8640368076041334,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.9914157152175909,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9754172876477241,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6458545241504907,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 8,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7405452787876122,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.9299680270254616,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 4.697288872674107,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 2.6759628783911467,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.2415614390047267,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.505979177355767,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.1390246421098695,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7739557474851608,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 9,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.8208393454551697,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 2.307042925362475,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.162886612396682,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.412521530606318,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.6133385658729815,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.1521129012107854,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9569200471043585,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6025623947381963,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 10,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6998730763792991,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.704924704739824,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.47006088605267,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.8022338882088655,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.8870547968894231,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.5579047430306674,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.1125280551612375,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6895271068438882,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 11,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7410270877182481,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 2.909601263469087,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.147337917366529,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.2595383051928357,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.8161060667975097,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.5243785776197918,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9187705039978021,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5177703984081744,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 12,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6930213138461111,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.5286354768089954,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.242101419623941,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.7375594159588215,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.7219050578598396,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.6741019539535047,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9503445141017433,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6489141955971718,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 13,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6727540142834179,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.500445785792545,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.42900689896196,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 2.2949546577641735,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.0209857147186963,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.796384383365513,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.1622587233781794,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7926743585616342,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 14,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7839174956083297,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.627478399453685,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.1086095651146017,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.887682184204456,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.9863261419814044,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.9992081671953204,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.181773486733436,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7212245360016815,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 15,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7746026426553723,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 2.8780545145273213,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.538638592883944,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.4674435575871003,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.7346894756919902,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.3621141068637372,
+      "calibration_n": 280,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9628065764904012,
+      "calibration_n": 2520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6374062933027741,
+      "calibration_n": 10752,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 16,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7179168772883705,
+      "calibration_n": 13552,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.9476146891014654,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.4748204041970885,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.5825187005335464,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.6891089179087397,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.7122396111488343,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0086611926555613,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6129269808530807,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 17,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6832717046141624,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.019894619472327,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.2961034195264793,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 2.23813084885478,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.1002392292721197,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.877575191552752,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.16325916275382,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7638472318649292,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 18,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7770799696445465,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.915785857290028,
+      "calibration_n": 270,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.9941976597998283,
+      "calibration_n": 2430,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.573798281699419,
+      "calibration_n": 10368,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.6857900906587013,
+      "calibration_n": 13068,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.7051161646842945,
+      "calibration_n": 270,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0035605683922737,
+      "calibration_n": 2430,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5942543320357797,
+      "calibration_n": 10368,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 19,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6587286915630101,
+      "calibration_n": 13068,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.8498128507286324,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.554806500370614,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.5013025910593552,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.6877167643513526,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.5170286595821383,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0136339426040641,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6339791461825368,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 20,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7224024280905722,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.500460851727985,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.2656134838238313,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.922287507657892,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.5393405663082342,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 2.278897099569441,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.248454836010932,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7296270146965981,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 21,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.9026098996400833,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 5.000411139737116,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.5693356602452675,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.7463766978762578,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.7947383754653856,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 2.004940599948168,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.2029140710830684,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6694323737174273,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 22,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.707465123385191,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.8550082720816135,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.395415677130222,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.6125400017946951,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.5124320295173672,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.9925030380487447,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0266050644218918,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6741964221000666,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 23,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.660193610191345,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.517200967483223,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.598289999226105,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 2.082685150555335,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.0030116161797196,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.9334705533459788,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.2423743128776545,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7857783436775208,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 24,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7988635301589966,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.9929984737187625,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.2951250799000227,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.4164206640329207,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.6072360205929725,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.4471046201884747,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.941634505987167,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5605112269520758,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 25,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6492142617702482,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.998610204551369,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.0695460399845595,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.7402347636176265,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.0417845868039874,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.6656651332974441,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.2714788079261765,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7202507585287088,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 26,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7967825263738632,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.915372952818871,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 4.027599652972992,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 2.2840520616155118,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.0969256904209033,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.6923382908105853,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.1938687443733214,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7513188049197197,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 27,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7965478785336018,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.415659338410478,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.899005598411895,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.5984188090660594,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.7072498577414075,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.6464461535215387,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.213283520936966,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6386100172996519,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 28,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7000026203691959,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.5580475953407587,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.221772301243618,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.562109269449138,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.5850979471579194,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.8057562217116359,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9599186778068537,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5836647301912308,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 29,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6471783816814423,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.03031988888979,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.498191084899007,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.686574199609457,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.030826841900124,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.7643965512514117,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.01374280899763,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6507808730006217,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 30,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7986073732376099,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.815817487984896,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 4.024650727619882,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.9723970866645677,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.1442022787290624,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 2.2793958224356183,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.3011919111013412,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7729263979941593,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 31,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.83188535310328,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 2.5974876993801446,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.644328783033414,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.8530535870231681,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 2.0526788608171045,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.3221841566264638,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.1120271027088162,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6757328689098355,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 32,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7483166337013244,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 2.9372619699686773,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.543786812294271,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.617838788684457,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.837644233298488,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.2524864614009859,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0004533499479287,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.6504848015960302,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 33,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7756910905241964,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.3499565635633193,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.254199285409413,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.441815065895207,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.6093688561581072,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.5652645215392118,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9123338237404821,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5913999646902082,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 34,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.683031678199768,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.0128859044518324,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.132568307779726,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.7345583161804825,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.6830534720793366,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.4419567137956626,
+      "calibration_n": 290,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.1178576350212084,
+      "calibration_n": 2610,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.620349794626236,
+      "calibration_n": 11136,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 35,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6709918186534196,
+      "calibration_n": 14036,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 3.112434028822465,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 3.083914696378633,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.8856676690251326,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.9108585137291807,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.503956682980061,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.0907865554094307,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7461306523531671,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 36,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7887450248003004,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 4.844599588826532,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.9502950831723864,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.851178013611934,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.9543925221718368,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.8276326060295114,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 1.155575668811798,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.7199799403548239,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 37,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.7760252058506009,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Delayed_Adjusted",
+      "band": "001-010",
+      "absolute_error_q95": 2.9402862573042516,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Delayed_Adjusted",
+      "band": "011-100",
+      "absolute_error_q95": 2.283037379523739,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Delayed_Adjusted",
+      "band": "101-484",
+      "absolute_error_q95": 1.3303835129365325,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Delayed_Adjusted",
+      "band": "485-968",
+      "absolute_error_q95": 1.375347353285178,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Immediate_Selected",
+      "band": "001-010",
+      "absolute_error_q95": 1.7753929579630507,
+      "calibration_n": 300,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Immediate_Selected",
+      "band": "011-100",
+      "absolute_error_q95": 0.9447308599948883,
+      "calibration_n": 2700,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Immediate_Selected",
+      "band": "101-484",
+      "absolute_error_q95": 0.5565419316291809,
+      "calibration_n": 11520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    },
+    {
+      "symbol_id": 38,
+      "method": "Immediate_Selected",
+      "band": "485-968",
+      "absolute_error_q95": 0.6020615965127945,
+      "calibration_n": 14520,
+      "source": "selected-model development errors; empirical, no iid/conformal guarantee"
+    }
+  ],
+  "selection_uses_final_test": false,
+  "baseline_window": 20,
+  "comparison_original": {
+    "order": [
+      1,
+      0,
+      1
+    ],
+    "trend": "c",
+    "window": 20
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "block_length_dates": 10,
+    "seed": 8003
+  },
+  "source_hashes_at_freeze": {
+    "core.py": "7c5a1eeff3576d9d9fd797bb9ab5453d2be49b10690eb928f5d1a2c5641736e5",
+    "analysis_stage.py": "7ae4356b40bbc4bfb9c360b218dd43b4ad9ebca14576eaba52c618ef08f861eb",
+    "final_stage.py": "772299ecb00921e2f615715300f1cf2050d7041d982789d4661902832a10a48b",
+    "run_experiment.py": "094c4aa28c03d6a77e81312e58ed918e46432a0de6b6e6db1a4f5ec3fa440208",
+    "check_protocol.py": "bc08c933d3b5d04e1a10c5b17e463c27ee7f52340a6941850aa1eed259da0a51"
+  }
+}

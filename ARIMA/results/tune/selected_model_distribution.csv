@@ -1,0 +1,9 @@
+regime,window,trend,model,assets
+delay,60,c,AR1,2
+delay,60,c,AR2,1
+delay,60,c,ARMA11,9
+delay,60,c,MA1,23
+delay,60,c,MA19,4
+immediate,60,c,MA19,29
+immediate,60,c,MA20,5
+immediate,60,c,MA25,5

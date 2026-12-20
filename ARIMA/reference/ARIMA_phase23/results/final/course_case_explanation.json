@@ -1,0 +1,39 @@
+{
+  "symbol_id": 19,
+  "date_id": 1698,
+  "prediction_origin_time_id": 957,
+  "withheld_time_ids": [
+    958,
+    967
+  ],
+  "regime": "immediate labels hypothetical; fixed ten-step forecast, no answers within ten-step horizon",
+  "not_Kaggle_delayed_score": true,
+  "parameters_fit_through_date": 1694,
+  "state_updated_through_date_time": [
+    1698,
+    957
+  ],
+  "order": [
+    1,
+    0,
+    1
+  ],
+  "training_window": 10,
+  "metrics": {
+    "n": 10,
+    "weight_sum": 49.64282989501953,
+    "ae": 2.109220695343689,
+    "se": 0.5371206080225812,
+    "wse": 2.666418697717446,
+    "wy2": 2.611207309890831,
+    "interval_n": 10,
+    "covered_n": 10,
+    "interval_width_sum": 15.623798307134948,
+    "fallback_n": 0
+  },
+  "MAE": 0.2109220695343689,
+  "RMSE": 0.231758626165798,
+  "weighted_R2": -0.02114400783786241,
+  "coverage95": 1.0,
+  "note": "only10 observations; not used for tuning or global model ranking"
+}

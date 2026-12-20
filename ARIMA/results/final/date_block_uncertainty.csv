@@ -1,0 +1,11 @@
+method,weighted_R2,bootstrap_low95,bootstrap_high95,block_dates,replicates,note
+Delayed_Adjusted,-0.00109169335860404,-0.0014486659332278106,-0.0007109044794367803,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+Delayed_Selected,-0.001716694837234245,-0.002131907996708643,-0.0012702879885586216,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+ImmediatePersistence,0.8048466834299748,0.7936775259359348,0.8206326292075843,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+Immediate_SameModel,0.6665372956879061,0.6553355195588315,0.6784861000014714,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+Immediate_Selected,0.8379151071429431,0.8294912999787748,0.8497740226204462,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+LastPublishedValue,-0.21766096687575298,-0.2737282482726238,-0.16997398821637577,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+Phase1_ARMA11,-0.004208434649850101,-0.006354371375718687,-0.002442079885630627,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+PreviousDaySameTime,-0.9798735228414519,-1.0312027791020262,-0.9298755046023521,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+TrainingMean,-0.0022441248736302377,-0.004583355846704601,-0.0004702881809580173,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty
+Zero,0.0,0.0,0.0,10,1000,paired circular moving date blocks; all assets resampled together; approximate uncertainty

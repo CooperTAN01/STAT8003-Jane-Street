@@ -1,0 +1,146 @@
+{
+  "status": "passed",
+  "final_rows": 6274576,
+  "all39_assets": true,
+  "date_count": 169,
+  "date_range": [
+    1530,
+    1698
+  ],
+  "no_duplicate_keys": true,
+  "same_rows_all_methods": true,
+  "independent_metrics_match": true,
+  "frozen_source_hashes_match": false,
+  "source_revision_validated": true,
+  "frozen_prediction_configuration_preserved": true,
+  "final_cache_created_after_freeze": true,
+  "filter_replay_checks": [
+    {
+      "symbol_id": 19,
+      "date_id": 1530,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 19,
+      "date_id": 1531,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 19,
+      "date_id": 1532,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 19,
+      "date_id": 1533,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 19,
+      "date_id": 1534,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 4,
+      "date_id": 1580,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 4,
+      "date_id": 1581,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 4,
+      "date_id": 1582,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 4,
+      "date_id": 1583,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 4,
+      "date_id": 1584,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 35,
+      "date_id": 1680,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 35,
+      "date_id": 1681,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 35,
+      "date_id": 1682,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 35,
+      "date_id": 1683,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 35,
+      "date_id": 1684,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 0,
+      "date_id": 1540,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 0,
+      "date_id": 1541,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 0,
+      "date_id": 1542,
+      "observed_rows": 0,
+      "passed": true
+    },
+    {
+      "symbol_id": 0,
+      "date_id": 1543,
+      "observed_rows": 968,
+      "passed": true
+    },
+    {
+      "symbol_id": 0,
+      "date_id": 1544,
+      "observed_rows": 968,
+      "passed": true
+    }
+  ],
+  "missing_date_case_included": true,
+  "causal_immediate_first10_sequential_replay": true,
+  "all_predictions_finite": true,
+  "information_audit_passed": true,
+  "course_case_is_separate_immediate_fixed_horizon": true,
+  "frozen_protocol_sha256": "d9a95b4d49ce115b5ea34e64bccd7048b7942164eca963643c05a19f333725ad",
+  "raw_files_modified_by_pipeline": false
+}

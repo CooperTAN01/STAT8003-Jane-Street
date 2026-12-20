@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "symbol_id": 19,
+  "date_id": 1530,
+  "order": [
+    0,
+    0,
+    25
+  ],
+  "training_window": 60,
+  "training_missing_grid_positions": 1936,
+  "checks": 10,
+  "maximum_absolute_difference": 2.209723326540569e-08,
+  "method": "independent one-step forecasts before observing each next answer"
+}
