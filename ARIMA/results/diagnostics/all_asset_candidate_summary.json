@@ -1,0 +1,32 @@
+{
+  "created_at_utc": "2026-12-26T16:29:19.959630+00:00",
+  "test_data_used": false,
+  "symbol_count": 39,
+  "candidates_per_symbol": 10,
+  "diagnostic_count": 390,
+  "parameter_count": 4758,
+  "workers": 14,
+  "runtime_seconds": 430.5,
+  "diagnostic_sources": {
+    "new_fit": 230,
+    "existing_selected_diagnostics": 150,
+    "existing_asset19_course_case": 10
+  },
+  "ljung_box_K": [
+    30,
+    40,
+    60,
+    100
+  ],
+  "ljung_box_non_rejections_at_5pct": {
+    "30": 0,
+    "40": 2,
+    "60": 3,
+    "100": 0
+  },
+  "ljung_box_no_rejection_at_all_K": 0,
+  "residual_jarque_bera_rejections": 390,
+  "arch10_rejections": 390,
+  "diagnostics_csv": "all_asset_candidate_diagnostics.csv",
+  "parameters_csv": "all_asset_candidate_parameters.csv"
+}

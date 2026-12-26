@@ -26,3 +26,4 @@ The pipeline screens windows, performs rolling-origin order selection, freezes t
 - `figures/` contains representative diagnostic and comparison figures.
 
 - [Asset 19 candidate diagnostics](results/diagnostics/asset19_all_candidate_diagnostics.md) covers all ten dynamic candidates in the course case and links to the full test and parameter tables.
+- [All-asset candidate diagnostics](results/diagnostics/all_asset_candidate_diagnostics.md) contains the fitted-model and parameter tables for all ten dynamic candidates for each of the 39 assets.
