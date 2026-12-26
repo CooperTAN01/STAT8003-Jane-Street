@@ -1,0 +1,66 @@
+{
+  "scope": {
+    "evaluation_dates": [
+      1530,
+      1698
+    ],
+    "date_count": 169,
+    "assets": 39,
+    "rows": 6274576
+  },
+  "seeds": {
+    "seed0": {
+      "best_epoch": 8,
+      "best_epoch_validation_r2": 0.025290191173553467,
+      "final_validation_r2": 0.02523855486876614,
+      "weighted_R2": 0.014973583101489774,
+      "MAE": 0.5303774571483124,
+      "RMSE": 0.8082515606207459,
+      "epochs_trained": 10,
+      "mean_epoch_seconds": 215.27306238096207
+    },
+    "seed1": {
+      "best_epoch": 9,
+      "best_epoch_validation_r2": 0.02601182460784912,
+      "final_validation_r2": 0.026024457810489787,
+      "weighted_R2": 0.014996588575970193,
+      "MAE": 0.530283354922651,
+      "RMSE": 0.8082352919460498,
+      "epochs_trained": 11,
+      "mean_epoch_seconds": 215.50472467900678
+    }
+  },
+  "per_asset_seed0": {
+    "positive_R2": 39,
+    "beats_ARIMA_R2": 39,
+    "min_R2": 0.0023251815832595613,
+    "max_R2": 0.036431831206604426,
+    "mean_R2": 0.014332651898728135,
+    "median_R2": 0.012633751720866226,
+    "delta_vs_ARIMA_min": 0.0030444688040957013,
+    "delta_vs_ARIMA_median": 0.013916648129887799,
+    "delta_vs_ARIMA_mean": 0.015342666978711356
+  },
+  "seed_stability": {
+    "outer_weighted_R2_difference": 2.3005474480419785e-05,
+    "per_asset_R2_correlation": 0.9915192399403968,
+    "per_asset_R2_mean_absolute_difference": 0.0008992317978302295,
+    "per_asset_R2_max_absolute_difference": 0.0030482577302702873
+  },
+  "per_date_seed0": {
+    "mean_R2": 0.014699298202474969,
+    "median_R2": 0.013109231719127257,
+    "positive_dates": 157,
+    "beats_ARIMA_dates": 156,
+    "worst_date": 1571,
+    "worst_R2": -0.01685048520768473,
+    "best_date": 1596,
+    "best_R2": 0.06597458680413071
+  },
+  "headline_differences": {
+    "seed0_vs_zero_R2_pp": 1.4973583101489774,
+    "seed0_vs_ARIMA_R2_pp": 1.6065276460093814,
+    "seed0_vs_ARIMA_relative_wse_reduction_pct": 1.604775765264233,
+    "validation_to_outer_R2_drop": 0.010264971767276365
+  }
+}
