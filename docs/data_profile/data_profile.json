@@ -1,0 +1,125 @@
+{
+  "created_local_date": "2026-11-20",
+  "raw_bytes": 12299797521,
+  "physical_train_columns": 92,
+  "global": {
+    "n_rows": 47127338.0,
+    "first_date_id": 0.0,
+    "last_date_id": 1698.0,
+    "n_dates": 1699.0,
+    "min_time_id": 0.0,
+    "max_time_id": 967.0,
+    "n_symbols": 39.0,
+    "target_min": -5.0,
+    "target_max": 5.0,
+    "target_mean": -0.002140649066501281,
+    "target_std": 0.8898516130212969,
+    "target_skewness": 0.46889425184428407,
+    "target_excess_kurtosis": 6.863652477644091,
+    "target_nulls": 0.0,
+    "target_nonfinite": 0.0,
+    "invalid_weights": 0.0,
+    "zero_weights": 0.0,
+    "negative_weights": 0.0,
+    "weight_min": 0.14996665716171265,
+    "weight_max": 10.240419387817383
+  },
+  "recommended_symbol_by_preholdout_coverage": 19,
+  "selection_cutoff_date_id": 1688,
+  "selected_asset_rows": 1550501,
+  "selected_asset_duplicate_keys": 0,
+  "selected_asset_days_with_integer_gaps": 0,
+  "selected_asset_total_integer_gaps": 0,
+  "preliminary_stationarity_checks": {
+    "daily_mean_full_preholdout": {
+      "n": 1674,
+      "mean": -1.4035238447071383e-06,
+      "std": 0.15062627128745823,
+      "acf_lags_1_to_10": [
+        -0.016030856729919118,
+        0.037740802426753366,
+        0.041224348483532756,
+        0.004410929599201344,
+        0.04162159136500779,
+        -0.016725739957297783,
+        -0.014215337966586231,
+        0.02596722171071236,
+        -0.01557556631851536,
+        0.026264487340626735
+      ],
+      "adf_statistic": -22.149687388039304,
+      "adf_pvalue": 0.0,
+      "adf_used_lags": 2,
+      "kpss_statistic": 0.5353219480398845,
+      "kpss_pvalue_reported": 0.03371127296398997,
+      "kpss_used_lags": 10,
+      "warnings": [
+        "adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.",
+        "kpss currently returns a plain tuple whose length and layout depends on the store argument (and which silently drops `lags` when store=True). In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning a KPSSResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning."
+      ]
+    },
+    "daily_mean_recent_500_preholdout": {
+      "n": 500,
+      "mean": 0.017931861126146687,
+      "std": 0.13475798417037363,
+      "acf_lags_1_to_10": [
+        0.016326075300484025,
+        -0.043633712891979794,
+        0.026120990670147046,
+        0.005949117926153687,
+        0.02284727745463643,
+        -0.02687376579281422,
+        -0.008922007360306735,
+        -0.05670991581422982,
+        -0.026944330123216863,
+        0.03680972871670559
+      ],
+      "adf_statistic": -21.923010401131243,
+      "adf_pvalue": 0.0,
+      "adf_used_lags": 0,
+      "kpss_statistic": 0.18772380754312826,
+      "kpss_pvalue_reported": 0.1,
+      "kpss_used_lags": 0,
+      "warnings": [
+        "adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.",
+        "The test statistic is outside of the range of p-values available in the look-up table. The actual p-value is greater than the p-value returned.",
+        "kpss currently returns a plain tuple whose length and layout depends on the store argument (and which silently drops `lags` when store=True). In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning a KPSSResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning."
+      ]
+    },
+    "intraday_recent_20_days_preholdout": {
+      "n": 19360,
+      "mean": -0.006035050010986031,
+      "std": 0.5513763381110852,
+      "acf_lags_1_to_10": [
+        0.8822120812749471,
+        0.8267525827610072,
+        0.7805403055077561,
+        0.732268433197401,
+        0.6827177888266109,
+        0.6365460417037007,
+        0.5906419892005642,
+        0.5430728226003204,
+        0.5006099914498039,
+        0.45579332173472603
+      ],
+      "adf_statistic": -23.181686613948674,
+      "adf_pvalue": 0.0,
+      "adf_used_lags": 20,
+      "kpss_statistic": 0.31312811931651036,
+      "kpss_pvalue_reported": 0.1,
+      "kpss_used_lags": 74,
+      "warnings": [
+        "adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.",
+        "The test statistic is outside of the range of p-values available in the look-up table. The actual p-value is greater than the p-value returned.",
+        "kpss currently returns a plain tuple whose length and layout depends on the store argument (and which silently drops `lags` when store=True). In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning a KPSSResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning."
+      ]
+    }
+  },
+  "notes": [
+    "Missingness comes from Parquet null metadata; feature NaN/Inf counts not separately scanned.",
+    "Duplicate keys checked only for the coverage-selected asset, not the entire panel.",
+    "Integer time_id gaps are not measurements of physical elapsed time.",
+    "No model fitting, hyperparameter selection or holdout prediction was performed."
+  ],
+  "elapsed_seconds": 4.772172927856445
+}

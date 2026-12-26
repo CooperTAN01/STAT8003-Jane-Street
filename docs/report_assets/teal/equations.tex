@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\section*{Forecast evaluation and adjustment}
+\[
+R_w^2=1-\frac{\sum_i w_i(y_i-\hat y_i)^2}{\sum_i w_i y_i^2}
+\]
+\[
+\hat y_{\mathrm{adj}}=0.5\hat\mu+(\hat y-\hat\mu)=\hat y-0.5\hat\mu
+\]
+\section*{GRU recurrence}
+\begin{align*}
+r_t &= \sigma(W_{ir} x_t + b_{ir} + W_{hr} h_{t-1} + b_{hr})\\
+z_t &= \sigma(W_{iz} x_t + b_{iz} + W_{hz} h_{t-1} + b_{hz})\\
+n_t &= \tanh(W_{in} x_t + b_{in} + r_t \odot (W_{hn} h_{t-1} + b_{hn}))\\
+h_t &= (1-z_t)\odot n_t + z_t\odot h_{t-1}
+\end{align*}
+\section*{Auxiliary targets}
+\begin{align*}
+\mathrm{responder}_9(i) &= \mathrm{responder}_8(i)+\mathrm{responder}_8(i+4)\\
+\mathrm{responder}_{10}(i) &= \mathrm{responder}_6(i)+\mathrm{responder}_6(i+20)+\mathrm{responder}_6(i+40)
+\end{align*}
+\end{document}

@@ -1,0 +1,11 @@
+filename,n_rows,first_date_id,last_date_id,min_time_id,max_time_id,n_symbols
+raw_data\train.parquet\partition_id=0\part-0.parquet,1944210,0,169,0,848,20
+raw_data\train.parquet\partition_id=1\part-0.parquet,2804247,170,339,0,848,20
+raw_data\train.parquet\partition_id=2\part-0.parquet,3036873,340,509,0,848,29
+raw_data\train.parquet\partition_id=3\part-0.parquet,4016784,510,679,0,967,29
+raw_data\train.parquet\partition_id=4\part-0.parquet,5022952,680,849,0,967,33
+raw_data\train.parquet\partition_id=5\part-0.parquet,5348200,850,1019,0,967,36
+raw_data\train.parquet\partition_id=6\part-0.parquet,6203912,1020,1189,0,967,39
+raw_data\train.parquet\partition_id=7\part-0.parquet,6335560,1190,1359,0,967,39
+raw_data\train.parquet\partition_id=8\part-0.parquet,6140024,1360,1529,0,967,39
+raw_data\train.parquet\partition_id=9\part-0.parquet,6274576,1530,1698,0,967,39

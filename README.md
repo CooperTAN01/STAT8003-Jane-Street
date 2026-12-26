@@ -24,7 +24,9 @@ The delayed-label ARIMA does not beat the zero benchmark in the pooled test. Imm
 - `docs/` records the shared evaluation protocol.
 - `predictions/` documents the local prediction-file format.
 
-Raw data, model weights, caches and full prediction Parquet files are intentionally excluded. Do not add credentials, private notes or restricted competition material.
+[Experiment handoff](docs/experiment_handoff.md) links to the detailed tables, report assets, ARIMA forecast downloads and commands for rerunning the analysis.
+
+Raw competition inputs, model weights and full prediction files containing observed labels or weights stay outside Git. Publish project outputs without credentials or restricted competition material.
 
 ## Getting started
 
