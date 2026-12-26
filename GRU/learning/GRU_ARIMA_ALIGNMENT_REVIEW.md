@@ -245,7 +245,7 @@ Local verification on 2026-12-25:
    teaching example, not a leakage-safe Jane Street gate. Training its gate
    on the same sequences used to train the neural expert gives the expert
    unrealistically good errors; its `bfill` can use later observations, and
-   zero-initialized online LSTM forecasts pollute early error features. Do
+   zero-initialized online neural forecasts pollute early error features. Do
    not run or report that code as-is.
 
 ## What is missing from the project deliverables
@@ -266,7 +266,7 @@ They are useful evidence but do not yet form a submission-ready report.
 | One final report | two Chinese research Markdown files, no title page, abstract, table of contents or references | write one cohesive report, probably English; include the course-required sequence explicitly; archive code in appendix |
 | GRU results | no trained GRU result on the common 1530-1698 window | one aligned run, aggregate/per-asset metrics, comparisons with zero and delayed ARIMA |
 | GRU figures | none | training/validation curves, prediction or error diagnostics, per-asset and per-date summaries |
-| GRU integration | code lives outside the team repo; `LSTM/` and `Hybrid/` are placeholders; root README still mentions LSTM | after review, copy the validated GRU code into a team branch, replace the stale placeholders/labels, keep large artifacts out of Git |
+| GRU integration | the validated GRU implementation is now in this repository | keep large artifacts out of Git and maintain the shared delayed-label protocol |
 | Reproducibility | environment paths/versions and run instructions are split across notes | README with environment, seeds, data window, timing, checkpoint behavior, exact commands, output paths |
 | Gate | only lecturer material and a critique | optional future-work section; implement only after the core result and report are safe |
 
@@ -340,7 +340,7 @@ state before resuming.
 
 ## Optional gating: what would be honest
 
-If there is time after the report is drafted, the first hybrid should be a
+If there is time after the report is drafted, the first ensemble should be a
 fixed-weight average of aligned ARIMA and GRU forecasts, with the weight
 chosen only on development rows. Only if that helps should a gate be tried.
 It would need:

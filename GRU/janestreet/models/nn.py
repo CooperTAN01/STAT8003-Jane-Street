@@ -37,8 +37,8 @@ def flatten_collate_fn(batch: list) -> tuple[torch.Tensor, ...]:
 class CustomTensorDataset(Dataset):
     """Dataset wrapping tensors, grouped by datetime.
 
-    The dataset groups data by dates, reshapes it to 3D 
-    (`dates * stocks x time_ids x features`), stores it, 
+    The dataset groups data by dates, reshapes it to 3D
+    (`dates * stocks x time_ids x features`), stores it,
     and returns data for a single date.
 
     Args:
@@ -50,7 +50,7 @@ class CustomTensorDataset(Dataset):
         dates (ndarray or Tensor): Date IDs.
         times (ndarray or Tensor): Time IDs.
         resp_mask (ndarray or Tensor or None): Validity mask for responder targets.
-        on_batch (bool): If True, data is reshaped when calling `__getitem__`. 
+        on_batch (bool): If True, data is reshaped when calling `__getitem__`.
             Required if the number of time IDs per date is not uniform.
     """
     T = 968
@@ -79,7 +79,7 @@ class CustomTensorDataset(Dataset):
             dates (ndarray or Tensor): Date IDs.
             times (ndarray or Tensor): Time IDs.
             resp_mask (ndarray or Tensor or None): Validity mask for responder targets.
-            on_batch (bool): If True, data is reshaped when calling `__getitem__`. 
+            on_batch (bool): If True, data is reshaped when calling `__getitem__`.
                 Required if the number of time IDs per date is not uniform.
         """
         self.on_batch = on_batch
@@ -184,8 +184,8 @@ class CustomTensorDataset(Dataset):
 class ModelRBase(nn.Module):
     """Base recurrent model.
 
-    This class defines a recurrent neural network with GRU or LSTM layers, 
-    followed by fully connected (linear) layers. Dropout can be applied 
+    This class defines a recurrent neural network with GRU layers,
+    followed by fully connected (linear) layers. Dropout can be applied
     after each recurrent and linear layer.
 
     Args:
@@ -194,10 +194,10 @@ class ModelRBase(nn.Module):
         dropout_rates (list): List of dropout rates for the recurrent layers.
         hidden_sizes_linear (list): List of hidden sizes for the linear layers.
         dropout_rates_linear (list): List of dropout rates for the linear layers.
-        model_type (str): Type of the model, either "gru" or "lstm".
+        model_type (str): Recurrent model type. The active implementation uses GRU.
 
     Raises:
-        ValueError: If `model_type` is not "gru" or "lstm".
+        ValueError: Only the GRU model type is supported.
     """
     def __init__(
         self,
@@ -217,10 +217,10 @@ class ModelRBase(nn.Module):
             dropout_rates (list): List of dropout rates for the recurrent layers.
             hidden_sizes_linear (list): List of hidden sizes for the linear layers.
             dropout_rates_linear (list): List of dropout rates for the linear layers.
-            model_type (str): Type of the model, either "gru" or "lstm".
+            model_type (str): Recurrent model type. The active implementation uses GRU.
 
         Raises:
-            ValueError: If `model_type` is not "gru" or "lstm".
+            ValueError: Only the GRU model type is supported.
         """
         super(ModelRBase, self).__init__()
         self.num_layers = len(hidden_sizes)
@@ -229,12 +229,9 @@ class ModelRBase(nn.Module):
         self.dropout_rates = nn.ModuleList()
         for i in range(self.num_layers):
             input_dim = input_size if i == 0 else hidden_sizes[i - 1]
-            if model_type == "gru":
-                layer = nn.GRU(input_dim, hidden_sizes[i], num_layers=1, batch_first=True)
-            elif model_type == "lstm":
-                layer = nn.LSTM(input_dim, hidden_sizes[i], num_layers=1, batch_first=True)
-            else:
-                raise ValueError("Unknown model type")
+            if model_type not in (None, "gru"):
+                raise ValueError("Only GRU is supported")
+            layer = nn.GRU(input_dim, hidden_sizes[i], num_layers=1, batch_first=True)
             self.gru_layers.append(layer)
             self.dropout_rates.append(nn.Dropout(dropout_rates[i]))
 
@@ -261,15 +258,15 @@ class ModelRBase(nn.Module):
         Forward pass of the model.
 
         Args:
-            x (torch.Tensor): Input tensor of shape (D, T, input_size), 
-                where D is the batch size, T is the sequence length, 
+            x (torch.Tensor): Input tensor of shape (D, T, input_size),
+                where D is the batch size, T is the sequence length,
                 and `input_size` is the number of features.
-            hidden (bool, optional): Initial hidden state for the recurrent layers. 
+            hidden (bool, optional): Initial hidden state for the recurrent layers.
                 Defaults to None.
 
         Returns:
             tuple[torch.Tensor, torch.Tensor]: A tuple containing:
-                - Output tensor of shape (D, T), where D is the batch size and 
+                - Output tensor of shape (D, T), where D is the batch size and
                   T is the sequence length.
                 - Hidden state tensor from the last recurrent layer.
         """
@@ -294,8 +291,8 @@ class ModelRBase(nn.Module):
 class ModelR(nn.Module):
     """Recurrent model with auxiliary targets.
 
-    This model uses multiple recurrent networks (GRU or LSTM) to predict both 
-    the primary target and auxiliary targets. The auxiliary targets are 
+    This model uses multiple GRU networks to predict both
+    the primary target and auxiliary targets. The auxiliary targets are
     combined using a fully connected layer to produce the final output.
 
     Args:
@@ -304,7 +301,7 @@ class ModelR(nn.Module):
         dropout_rates (list): List of dropout rates for the recurrent layers.
         hidden_sizes_linear (list): List of hidden sizes for the linear layers.
         dropout_rates_linear (list): List of dropout rates for the linear layers.
-        model_type (str): Type of the model, either "gru" or "lstm".
+        model_type (str): Recurrent model type. The active implementation uses GRU.
     """
     def __init__(
         self,
@@ -324,7 +321,7 @@ class ModelR(nn.Module):
             dropout_rates (list): List of dropout rates for the recurrent layers.
             hidden_sizes_linear (list): List of hidden sizes for the linear layers.
             dropout_rates_linear (list): List of dropout rates for the linear layers.
-            model_type (str): Type of the model, either "gru" or "lstm".
+            model_type (str): Recurrent model type. The active implementation uses GRU.
         """
         super(ModelR, self).__init__()
         self.num_resp = 4
@@ -355,16 +352,16 @@ class ModelR(nn.Module):
         Forward pass of the model.
 
         Args:
-            x (torch.Tensor): Input tensor of shape (D, T, input_size), 
-                where D is the batch size, T is the sequence length, 
+            x (torch.Tensor): Input tensor of shape (D, T, input_size),
+                where D is the batch size, T is the sequence length,
                 and `input_size` is the number of features.
-            hidden (torch.Tensor or None, optional): Initial hidden state for 
+            hidden (torch.Tensor or None, optional): Initial hidden state for
                 the recurrent layers. Defaults to None.
 
         Returns:
             tuple[torch.Tensor, torch.Tensor, torch.Tensor]: A tuple containing:
                 - Output tensor (torch.Tensor): Final output tensor of shape (D, T).
-                - Auxiliary targets (torch.Tensor): Tensor of shape (D, T, num_resp), 
+                - Auxiliary targets (torch.Tensor): Tensor of shape (D, T, num_resp),
                   where `num_resp` is the number of auxiliary targets.
                 - Hidden state (torch.Tensor): Hidden state from the last recurrent layer.
         """
@@ -390,12 +387,12 @@ class ModelR(nn.Module):
 class NN:
     """Neural network model for time series data with auxiliary targets.
 
-    This class defines a recurrent neural network (GRU or LSTM) with 
-    optional linear layers and dropout. It includes functionality for 
+    This class defines a GRU recurrent neural network with
+    optional linear layers and dropout. It includes functionality for
     training, validation, updating with new data, and making predictions.
 
     Args:
-        model_type (str, optional): Type of recurrent model, either "gru" or "lstm".
+        model_type (str, optional): Recurrent model type. The active implementation uses GRU.
         hidden_sizes (list, optional): List of hidden sizes for the recurrent layers.
         dropout_rates (list, optional): List of dropout rates for the recurrent layers.
         hidden_sizes_linear (list, optional): List of hidden sizes for the linear layers.
@@ -431,7 +428,7 @@ class NN:
         """Initialize the NN model.
 
         Args:
-            model_type (str, optional): Type of recurrent model, either "gru" or "lstm".
+            model_type (str, optional): Recurrent model type. The active implementation uses GRU.
             hidden_sizes (list, optional): List of hidden sizes for the recurrent layers.
             dropout_rates (list, optional): List of dropout rates for the recurrent layers.
             hidden_sizes_linear (list, optional): List of hidden sizes for the linear layers.
