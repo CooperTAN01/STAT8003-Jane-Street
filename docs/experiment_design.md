@@ -1,8 +1,12 @@
-# 统一实验设计
+# Shared experiment design
 
-- 原始日内 responder_6，symbol_id 0–38。开发期 date_id 0–1529 内自行选窗口，测试期统一 1530–1698，按实际存在的记录评分。测试日期已在早期实验中查看过，本轮为共同复评。
-- ARIMA 用滚动原点验证。LSTM 自行记录验证方案，缩放、选参和组合权重只使用开发期可用信息。
-- Kaggle 逐时点提供特征，当日真实目标次日才可用。只看历史目标的 ARIMA 可以预先计算当天多步预测。使用当前特征的 LSTM 要按时点更新，并说明输入差异。
-- 即时反馈是假设实验。先预测 t，再揭示 t 的目标。不能与次日公布场景混合比较。
-- 合并全部行，官方 R² = 1 − Σ(w × 误差²) / Σ(w × 真值²)。MAE 是绝对误差均值，RMSE 是平方误差均值开根号，两者不加权。另列各资产结果，资产等权平均单独标明。
-- 比较前核对两份输出的三列主键、真值和权重，禁止通过内连接静默丢行。额外特征带来的提升应与模型结构差异分开讨论。
+- Target: intraday `responder_6`, modelled separately for all 39 assets.
+- Development period: date_id 0–1529.
+- Common retrospective test period: date_id 1530–1698.
+- Primary metric: official weighted zero-mean R². Secondary metrics: unweighted MAE and RMSE.
+- Delayed-label regime: a date's target values are unavailable until the following date.
+- Immediate-feedback regime: the value at time t is revealed before forecasting time t+1. This is a diagnostic scenario and must not be pooled with the delayed-label results.
+- ARIMA uses rolling-origin validation. GRU records its chronological validation and online-update protocol.
+- Pooled metrics combine all valid scored rows. Asset-level results and equal-asset summaries are reported separately.
+- Before comparing predictions, verify the `(date_id, time_id, symbol_id)` keys, targets and weights. Never silently drop rows through an inner join.
+- Any feature advantage must be discussed separately from an architecture advantage.

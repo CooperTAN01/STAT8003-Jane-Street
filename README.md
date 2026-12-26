@@ -1,28 +1,36 @@
-# STAT8003 · Jane Street 日内预测
+# STAT8003 Jane Street Intraday Forecasting
 
-研究 39 个资产的 responder_6。我们关心两个问题：历史目标能预测多远？加入当时可见的市场特征后，LSTM 能否进一步改善预测？
+This repository contains the group's reproducible ARIMA and GRU experiments for the Jane Street Real-Time Market Data Forecasting competition. The target is `responder_6` for 39 assets.
 
-[ARIMA 总结](ARIMA/总体分析报告.md) · [实验过程](ARIMA/实验过程报告.md) · [39 个资产](ARIMA/results/final/39资产中文结果.csv) · [LSTM 接入](LSTM/README.md) · [统一实验设计](docs/experiment_design.md)
+## Headline ARIMA results
 
-## ARIMA 共同测试期结果
+The common retrospective test window is date_id 1530–1698, with 169 dates and 6,274,576 scored rows.
 
-169 个日期，6,274,576 条记录。两种场景分别比较。
-
-| 信息条件 | 方法 | 官方 R² | MAE | RMSE |
+| Information regime | Method | Official weighted R² | MAE | RMSE |
 |---|---|---:|---:|---:|
-| 次日公布 | 零预测 | 0 | 0.534063 | 0.814151 |
-| 次日公布 | ARIMA 调整版 | −0.001092 | 0.534170 | 0.814574 |
-| 即时反馈假设 | 上一时点真值 | 0.804847 | 0.241589 | 0.358642 |
-| 即时反馈假设 | ARIMA | 0.837915 | 0.218479 | 0.326800 |
+| Delayed labels | Zero forecast | 0.000000 | 0.534063 | 0.814151 |
+| Delayed labels | Adjusted ARIMA | −0.001092 | 0.534170 | 0.814574 |
+| Immediate feedback assumption | Previous observed value | 0.804847 | 0.241589 | 0.358642 |
+| Immediate feedback assumption | Selected ARIMA | 0.837915 | 0.218479 | 0.326800 |
 
-次日公布时，ARIMA 整体未超过零预测。即时反馈时，39 个资产均超过上一时点基线。即时反馈成绩不能当作竞赛成绩。
+The delayed-label ARIMA does not beat the zero benchmark in the pooled test. Immediate-feedback results are a separate diagnostic and are not competition-equivalent.
 
-![ARIMA 对照](ARIMA/figures/final_comparison.png)
+## Repository layout
 
-## 组员从这里开始
+- `ARIMA/` contains the model source, frozen protocol, diagnostics, figures and summary tables.
+- `GRU/` contains the group's GRU implementation, leakage audit and reported results.
+- `comparison/` contains the common prediction evaluator.
+- `data/` explains how to obtain the Kaggle data locally.
+- `docs/` records the shared evaluation protocol.
+- `predictions/` documents the local prediction-file format.
 
-1. 只看成果可直接打开上面的报告。[复现实验](ARIMA/README.md)需要另行[准备数据](data/README.md)。
-2. 从最新 main 创建个人分支，例如 git switch -c lstm/baseline。模型代码和汇总结果放在对应目录，通过 Pull Request 合并。
-3. 按[预测格式](predictions/README.md)在本地保留逐行输出，用 [evaluation.py](comparison/evaluation.py) 评分。组合方案见 [Hybrid](Hybrid/README.md)。
+Raw data, model weights, caches and full prediction Parquet files are intentionally excluded. Do not add credentials, private notes or restricted competition material.
 
-私有课程项目。请勿提交数据分片、密钥、训练缓存、模型权重或逐行预测。
+## Getting started
+
+```bash
+python -m pip install -r requirements.txt
+python ARIMA/src/check_protocol.py
+```
+
+See `ARIMA/README.md` and `GRU/README.md` for model-specific commands. Use a feature branch for experimental changes and open a pull request before merging into `main`.

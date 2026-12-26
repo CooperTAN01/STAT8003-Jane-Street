@@ -1,3 +1,14 @@
-# 数据
+# Data
 
-各成员通过 [Kaggle 比赛页](https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/data) 按规则取得 train.parquet，解压至仓库根目录 raw_data/train.parquet/partition_id=6/part-0.parquet 等路径。ARIMA 入口读取分区 6–9。也可以传入已包含 raw_data 的父目录。不要上传原始数据。
+Download the Jane Street Real-Time Market Data Forecasting data from the [Kaggle competition page](https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/data) according to its terms.
+
+For a full ARIMA run, place the relevant files under:
+
+```text
+raw_data/train.parquet/partition_id=6/part-0.parquet
+raw_data/train.parquet/partition_id=7/part-0.parquet
+raw_data/train.parquet/partition_id=8/part-0.parquet
+raw_data/train.parquet/partition_id=9/part-0.parquet
+```
+
+The command-line entry point accepts the parent directory through `--root`. Raw data are excluded from this public repository. Each contributor should obtain the data independently and comply with Kaggle's rules.

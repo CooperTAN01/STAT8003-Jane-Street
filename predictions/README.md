@@ -1,7 +1,17 @@
-# 本地逐行文件
+# Local prediction files
 
-每个模型和信息场景单独存放，例如 predictions/LSTM/delayed/。Parquet 字段为 date_id、time_id、symbol_id、weight、y_true、y_pred。前三列联合唯一。
+Store each model and information regime in a separate local directory. A standard Parquet file should contain:
 
-ARIMA 原生文件保存在运行目录 results/final/predictions/symbol_XX/block_DATE.parquet。actual 对应 y_true，P_Delayed_Adjusted 或 P_Immediate_Selected 对应 y_pred。文件已被 Git 忽略。
+```text
+date_id, time_id, symbol_id, weight, y_true, y_pred
+```
 
-在仓库根目录运行 python comparison/evaluation.py "predictions/LSTM/delayed/**/*.parquet"。ARIMA 原生文件追加 --arima delayed 或 --arima immediate。执行前安装根目录 requirements.txt。
+The first three columns form a unique key. ARIMA's native files use `actual` for `y_true`, and `P_Delayed_Adjusted` or `P_Immediate_Selected` for `y_pred`.
+
+Prediction files are ignored by Git because they are large. To score a standard model output from the repository root:
+
+```bash
+python comparison/evaluation.py "predictions/model/delayed/**/*.parquet"
+```
+
+For ARIMA native outputs, add `--arima delayed` or `--arima immediate`. Install the root `requirements.txt` first.
