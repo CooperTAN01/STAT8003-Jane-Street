@@ -1,0 +1,22 @@
+{
+  "symbol_id": 19,
+  "training_start_date": 1470,
+  "training_end_date": 1529,
+  "training_window_dates": 60,
+  "created_at_utc": "2026-12-26T16:09:43.751651+00:00",
+  "trend": "c",
+  "training_observations": 56144,
+  "grid_positions": 58080,
+  "test_data_used": false,
+  "candidate_count": 10,
+  "parameter_count": 122,
+  "ljung_box_K": [
+    30,
+    40,
+    60,
+    100
+  ],
+  "workers": 10,
+  "diagnostics_csv": "asset19_all_candidate_diagnostics.csv",
+  "parameters_csv": "asset19_all_candidate_parameters.csv"
+}

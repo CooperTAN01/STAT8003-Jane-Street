@@ -24,3 +24,5 @@ The pipeline screens windows, performs rolling-origin order selection, freezes t
 - `results/diagnostics/parameters.csv` contains parameter estimates and inference.
 - `results/diagnostics/diagnostics.csv` contains stationarity and residual checks.
 - `figures/` contains representative diagnostic and comparison figures.
+
+- [Asset 19 candidate diagnostics](results/diagnostics/asset19_all_candidate_diagnostics.md) covers all ten dynamic candidates in the course case and links to the full test and parameter tables.
