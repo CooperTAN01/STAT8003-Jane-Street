@@ -1,0 +1,78 @@
+{
+  "created_at_utc": "2026-12-27T06:10:23.808615+00:00",
+  "purpose": "one-direction added-term coverage for all ten asset-19 candidates",
+  "data": {
+    "symbol_id": 19,
+    "training_start_date": 1470,
+    "training_end_date": 1529,
+    "training_window_dates": 60,
+    "grid_shape": [
+      60,
+      968
+    ],
+    "observed_n": 56144,
+    "missing_n": 1936,
+    "responder6_sha256": "93693b80306408eb815b56e5a839eeefaf733fc58ad3be9af9a9079676240e76",
+    "source_partition": "D:\\HKU MDASC\\STAT8003 Time Series Analysis\\Project\\jane-street-real-time-market-data-forecasting\\train.parquet\\partition_id=8\\part-0.parquet"
+  },
+  "environment": {
+    "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scipy": "1.18.0",
+    "statsmodels": "0.14.6",
+    "pyarrow": "25.0.0"
+  },
+  "baseline_checks": [
+    {
+      "model": "ARMA11",
+      "order": [
+        1,
+        1
+      ],
+      "status": "ok",
+      "coefficient_max_abs_difference": 8.326672684688674e-17,
+      "aic_difference": 1.8189894035458565e-12,
+      "bic_difference": 0.0,
+      "llf_difference": 0.0,
+      "residual_acf20_difference": 0.0,
+      "LB30_Q_difference": 0.0,
+      "seconds": 2.772
+    },
+    {
+      "model": "MA20",
+      "order": [
+        0,
+        20
+      ],
+      "status": "ok",
+      "coefficient_max_abs_difference": 9.6710833785707e-17,
+      "aic_difference": 0.0,
+      "bic_difference": 0.0,
+      "llf_difference": 0.0,
+      "residual_acf20_difference": 5.0306980803327406e-17,
+      "LB30_Q_difference": 0.0,
+      "seconds": 39.075
+    }
+  ],
+  "arma22_start": {
+    "source": "best converged deterministic multi-start solution",
+    "start_params": [
+      0.0021788218017147047,
+      1.8757541781152676,
+      -0.8835171482769492,
+      -1.2188376738083118,
+      0.27536237346418146,
+      0.07198527071208549
+    ],
+    "search": "Default fit, nested ARMA(1,1), ARMA(2,1) and ARMA(1,2) starts, and 20 fixed-seed stationary/invertible starts; highest converged log-likelihood retained."
+  },
+  "test_data_used": false,
+  "existing_snapshots_modified": false,
+  "notes": [
+    "Only dates 1470-1529 for symbol 19 were read.",
+    "The 224 published diagnostic fits are unchanged.",
+    "The selected ARMA(2,2) solution is the highest-likelihood converged one found; local optima from nested starts were lower."
+  ]
+}
