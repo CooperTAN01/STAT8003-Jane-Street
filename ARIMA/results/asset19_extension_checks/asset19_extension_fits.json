@@ -1,0 +1,510 @@
+{
+  "ARMA22": {
+    "p": 2,
+    "d": 0,
+    "q": 2,
+    "trend": "c",
+    "observed_n": 56144,
+    "grid_n": 58080,
+    "missing_n": 1936,
+    "status": "ok",
+    "reason": "",
+    "params": {
+      "const": 0.0021789631173026658,
+      "ar.L1": 1.8757541589762612,
+      "ar.L2": -0.88351712902957,
+      "ma.L1": -1.2188378440186087,
+      "ma.L2": 0.2753625515533605,
+      "sigma2": 0.0719809022267546
+    },
+    "aic": 11613.215817726998,
+    "aicc": 11613.217264182322,
+    "bic": 11667.03327762399,
+    "llf": -5800.607908863499,
+    "min_AR_root": 1.0638796779134352,
+    "min_MA_root": 1.0877792416969432,
+    "seconds": 2.855,
+    "attempts": [
+      {
+        "method": "lbfgs_from_multi_start_optimum",
+        "converged": true,
+        "iterations": 1,
+        "warnflag": 0
+      }
+    ],
+    "warnings": [],
+    "estimation": "statsmodels ARIMA Gaussian MLE from deterministic multi-start optimum",
+    "parameter_inference": [
+      {
+        "parameter": "const",
+        "estimate": 0.0021789631173026658,
+        "standard_error": 0.008360559212350993,
+        "pvalue": 0.7943824121959031
+      },
+      {
+        "parameter": "ar.L1",
+        "estimate": 1.8757541589762612,
+        "standard_error": 0.005464843054758094,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ar.L2",
+        "estimate": -0.88351712902957,
+        "standard_error": 0.00495704802680279,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L1",
+        "estimate": -1.2188378440186087,
+        "standard_error": 0.005820442626923786,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L2",
+        "estimate": 0.2753625515533605,
+        "standard_error": 0.0025408011668010475,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "sigma2",
+        "estimate": 0.0719809022267546,
+        "standard_error": 0.00018052474486343113,
+        "pvalue": 0.0
+      }
+    ]
+  },
+  "MA21": {
+    "p": 0,
+    "d": 0,
+    "q": 21,
+    "trend": "c",
+    "observed_n": 56144,
+    "grid_n": 58080,
+    "missing_n": 1936,
+    "attempts": [
+      {
+        "method": "profile_exact_Gaussian_LBFGS",
+        "converged": true,
+        "iterations": 12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "gradient_max_abs": 9.769962621843854e-07
+      }
+    ],
+    "warnings": [],
+    "status": "ok",
+    "reason": "",
+    "params": {
+      "const": 0.0022097303280610822,
+      "ma.L1": 0.6240111793140003,
+      "ma.L2": 0.5782617867811994,
+      "ma.L3": 0.5379989560094551,
+      "ma.L4": 0.5155941986684203,
+      "ma.L5": 0.48822485188942794,
+      "ma.L6": 0.4726291009600624,
+      "ma.L7": 0.46388462760338345,
+      "ma.L8": 0.45340090280465356,
+      "ma.L9": 0.43140899173399216,
+      "ma.L10": 0.44642620424363627,
+      "ma.L11": 0.41810684600188114,
+      "ma.L12": 0.4159239702759596,
+      "ma.L13": 0.39811000123887513,
+      "ma.L14": 0.40206621157332906,
+      "ma.L15": 0.3827926074635249,
+      "ma.L16": 0.37027624667413966,
+      "ma.L17": 0.35001539946828003,
+      "ma.L18": 0.3185108074131845,
+      "ma.L19": 0.20914823385910028,
+      "ma.L20": -0.05199858387197576,
+      "ma.L21": -0.012766493006618,
+      "sigma2": 0.06596528061707799
+    },
+    "aic": 6752.060751500241,
+    "aicc": 6752.079767622606,
+    "bic": 6958.361014438711,
+    "llf": -3353.0303757501206,
+    "min_AR_root": null,
+    "min_MA_root": 1.0318003071153585,
+    "estimation": "profile exact Gaussian likelihood; finite-block MA / innovations / Kalman",
+    "independent_observed_blocks": 3,
+    "profiled_likelihood_verified": true,
+    "parameter_inference": [
+      {
+        "parameter": "const",
+        "estimate": 0.0022097303280610822,
+        "standard_error": 0.010111850086104384,
+        "pvalue": 0.8270171319120332
+      },
+      {
+        "parameter": "ma.L1",
+        "estimate": 0.6240111793140003,
+        "standard_error": 0.0021919859618400213,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L2",
+        "estimate": 0.5782617867811994,
+        "standard_error": 0.002545376395015392,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L3",
+        "estimate": 0.5379989560094551,
+        "standard_error": 0.0029158505733929956,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L4",
+        "estimate": 0.5155941986684203,
+        "standard_error": 0.002884237773928572,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L5",
+        "estimate": 0.48822485188942794,
+        "standard_error": 0.0032334194662112874,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L6",
+        "estimate": 0.4726291009600624,
+        "standard_error": 0.003333701518957765,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L7",
+        "estimate": 0.46388462760338345,
+        "standard_error": 0.0034883198462888534,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L8",
+        "estimate": 0.45340090280465356,
+        "standard_error": 0.003539483998953105,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L9",
+        "estimate": 0.43140899173399216,
+        "standard_error": 0.003538521878465357,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L10",
+        "estimate": 0.44642620424363627,
+        "standard_error": 0.0036066671532861607,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L11",
+        "estimate": 0.41810684600188114,
+        "standard_error": 0.0035960216744121793,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L12",
+        "estimate": 0.4159239702759596,
+        "standard_error": 0.0036870688863948277,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L13",
+        "estimate": 0.39811000123887513,
+        "standard_error": 0.0037011396966815206,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L14",
+        "estimate": 0.40206621157332906,
+        "standard_error": 0.0036212853075226273,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L15",
+        "estimate": 0.3827926074635249,
+        "standard_error": 0.003500538912933632,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L16",
+        "estimate": 0.37027624667413966,
+        "standard_error": 0.00342043727222327,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L17",
+        "estimate": 0.35001539946828003,
+        "standard_error": 0.00338936248734674,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L18",
+        "estimate": 0.3185108074131845,
+        "standard_error": 0.0032079681614084793,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L19",
+        "estimate": 0.20914823385910028,
+        "standard_error": 0.003157747601903651,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L20",
+        "estimate": -0.05199858387197576,
+        "standard_error": 0.0029734855893325104,
+        "pvalue": 1.7867254567899095e-68
+      },
+      {
+        "parameter": "ma.L21",
+        "estimate": -0.012766493006618,
+        "standard_error": 0.002548445810935526,
+        "pvalue": 5.456565063083432e-07
+      },
+      {
+        "parameter": "sigma2",
+        "estimate": 0.06596528061707799,
+        "standard_error": 0.00016496788520956293,
+        "pvalue": 0.0
+      }
+    ],
+    "seconds": 39.572
+  },
+  "MA27": {
+    "p": 0,
+    "d": 0,
+    "q": 27,
+    "trend": "c",
+    "observed_n": 56144,
+    "grid_n": 58080,
+    "missing_n": 1936,
+    "attempts": [
+      {
+        "method": "profile_exact_Gaussian_LBFGS",
+        "converged": true,
+        "iterations": 10,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "gradient_max_abs": 9.880984924364807e-07
+      }
+    ],
+    "warnings": [],
+    "status": "ok",
+    "reason": "",
+    "params": {
+      "const": 0.002209130001764395,
+      "ma.L1": 0.6241173099359243,
+      "ma.L2": 0.577692658292682,
+      "ma.L3": 0.537500804045842,
+      "ma.L4": 0.5128582945520586,
+      "ma.L5": 0.4826274178298691,
+      "ma.L6": 0.4631091073371458,
+      "ma.L7": 0.45270736830073677,
+      "ma.L8": 0.4370912918796402,
+      "ma.L9": 0.4126135027226817,
+      "ma.L10": 0.42695454165125546,
+      "ma.L11": 0.39832190268678974,
+      "ma.L12": 0.3951849703643243,
+      "ma.L13": 0.3768670618417694,
+      "ma.L14": 0.3800545294512122,
+      "ma.L15": 0.3604917632993563,
+      "ma.L16": 0.3474087259141906,
+      "ma.L17": 0.32683336445355093,
+      "ma.L18": 0.2951276270215609,
+      "ma.L19": 0.18550493640033022,
+      "ma.L20": -0.07631074976933999,
+      "ma.L21": -0.03803049078358924,
+      "ma.L22": -0.026810497089601308,
+      "ma.L23": -0.02900106773883355,
+      "ma.L24": -0.025945131488469657,
+      "ma.L25": -0.021780719825869863,
+      "ma.L26": -0.013760733231741672,
+      "ma.L27": -0.016830963703066408,
+      "sigma2": 0.06593174876071634
+    },
+    "aic": 6735.508262417166,
+    "aicc": 6735.538236577373,
+    "bic": 6995.625985252628,
+    "llf": -3338.754131208583,
+    "min_AR_root": null,
+    "min_MA_root": 1.02913150853049,
+    "estimation": "profile exact Gaussian likelihood; finite-block MA / innovations / Kalman",
+    "independent_observed_blocks": 3,
+    "profiled_likelihood_verified": true,
+    "parameter_inference": [
+      {
+        "parameter": "const",
+        "estimate": 0.002209130001764395,
+        "standard_error": 0.009633944594457136,
+        "pvalue": 0.8186303883437872
+      },
+      {
+        "parameter": "ma.L1",
+        "estimate": 0.6241173099359243,
+        "standard_error": 0.0022032635306096695,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L2",
+        "estimate": 0.577692658292682,
+        "standard_error": 0.0025700448029437137,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L3",
+        "estimate": 0.537500804045842,
+        "standard_error": 0.0029560566757077895,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L4",
+        "estimate": 0.5128582945520586,
+        "standard_error": 0.0029502281677262266,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L5",
+        "estimate": 0.4826274178298691,
+        "standard_error": 0.003351615921392802,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L6",
+        "estimate": 0.4631091073371458,
+        "standard_error": 0.0035276637017427627,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L7",
+        "estimate": 0.45270736830073677,
+        "standard_error": 0.0037023378332495995,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L8",
+        "estimate": 0.4370912918796402,
+        "standard_error": 0.0038358705484454287,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L9",
+        "estimate": 0.4126135027226817,
+        "standard_error": 0.003958699793733887,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L10",
+        "estimate": 0.42695454165125546,
+        "standard_error": 0.0040605425267432015,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L11",
+        "estimate": 0.39832190268678974,
+        "standard_error": 0.004071546614823239,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L12",
+        "estimate": 0.3951849703643243,
+        "standard_error": 0.004197676924414698,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L13",
+        "estimate": 0.3768670618417694,
+        "standard_error": 0.004268998366409099,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L14",
+        "estimate": 0.3800545294512122,
+        "standard_error": 0.004233600402094959,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L15",
+        "estimate": 0.3604917632993563,
+        "standard_error": 0.0042086036939384406,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L16",
+        "estimate": 0.3474087259141906,
+        "standard_error": 0.004209368037378227,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L17",
+        "estimate": 0.32683336445355093,
+        "standard_error": 0.004219796022288934,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L18",
+        "estimate": 0.2951276270215609,
+        "standard_error": 0.004168981250232157,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L19",
+        "estimate": 0.18550493640033022,
+        "standard_error": 0.004136497952219268,
+        "pvalue": 0.0
+      },
+      {
+        "parameter": "ma.L20",
+        "estimate": -0.07631074976933999,
+        "standard_error": 0.004004315889837433,
+        "pvalue": 5.733994536080681e-81
+      },
+      {
+        "parameter": "ma.L21",
+        "estimate": -0.03803049078358924,
+        "standard_error": 0.0039003797421150303,
+        "pvalue": 1.8363699861719332e-22
+      },
+      {
+        "parameter": "ma.L22",
+        "estimate": -0.026810497089601308,
+        "standard_error": 0.0038741830685549445,
+        "pvalue": 4.5069804340877456e-12
+      },
+      {
+        "parameter": "ma.L23",
+        "estimate": -0.02900106773883355,
+        "standard_error": 0.0037573849553415215,
+        "pvalue": 1.1778237931277814e-14
+      },
+      {
+        "parameter": "ma.L24",
+        "estimate": -0.025945131488469657,
+        "standard_error": 0.0037527147126957855,
+        "pvalue": 4.721840299053421e-12
+      },
+      {
+        "parameter": "ma.L25",
+        "estimate": -0.021780719825869863,
+        "standard_error": 0.003405245768541203,
+        "pvalue": 1.5926474661546465e-10
+      },
+      {
+        "parameter": "ma.L26",
+        "estimate": -0.013760733231741672,
+        "standard_error": 0.0030933581717054793,
+        "pvalue": 8.64812356404806e-06
+      },
+      {
+        "parameter": "ma.L27",
+        "estimate": -0.016830963703066408,
+        "standard_error": 0.0027476385521987253,
+        "pvalue": 9.03365221710966e-10
+      },
+      {
+        "parameter": "sigma2",
+        "estimate": 0.06593174876071634,
+        "standard_error": 0.000166624297576076,
+        "pvalue": 0.0
+      }
+    ],
+    "seconds": 85.208
+  }
+}
