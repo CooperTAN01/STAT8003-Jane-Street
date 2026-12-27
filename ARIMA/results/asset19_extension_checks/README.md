@@ -41,3 +41,26 @@ reported in main-text Table 5 has AIC 6,726.33.
 The two published-fit baseline checks (ARMA(1,1) and MA(20)) reproduce their
 stored coefficients, AIC and Ljung–Box Q values to numerical tolerance; see
 `asset19_extension_run_metadata.json`.
+
+## Supplementary ARMA(2,2) multi-start audit
+
+`asset19_arma22_multistart_audit.csv` was added after the report review. It
+re-runs the Gaussian ARMA(2,2) likelihood on the same sealed asset-19 window
+(dates 1470-1529; 56,144 observed values on the 58,080-position grid). No test
+data were read. The settings match the extension runner: constant mean, d = 0,
+stationarity and invertibility enforced, `concentrate_scale=False`, OPG
+covariance and a maximum of 200 iterations.
+
+The audit records 25 starts: the saved winning start, the statsmodels default,
+the nested ARMA(1,1), ARMA(2,1) and ARMA(1,2) starts, and 20 starts generated
+with Python `random.Random(20261227)` inside the stationary/invertible
+coefficient region. All 25 attempts are reported. Twenty-one converged; four
+ended with `LinAlgError: Schur decomposition solver error` and are labelled
+`status=error` rather than treated as fits.
+
+The saved start reproduces the published selected solution (largest absolute
+parameter difference 4.44e-16), with log-likelihood -5800.607908863499. The
+next-best converged start has log-likelihood -5919.0360027611405, a gap of
+118.4280938976417. This supports the selection among the searched starts; it
+is not a proof that the likelihood has no higher local or global optimum.
+The primary fit files above remain unchanged.
