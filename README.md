@@ -26,6 +26,9 @@ The delayed-label ARIMA does not beat the zero benchmark in the pooled test. Imm
 
 [Experiment handoff](docs/experiment_handoff.md) links to the detailed tables, report assets, ARIMA forecast downloads and commands for rerunning the analysis.
 
+For a step-by-step rerun from authorised Kaggle inputs, lecturers and automated
+agents should follow the [reproduction guide](REPRODUCING.md).
+
 Raw competition inputs, model weights and full prediction files containing observed labels or weights stay outside Git. Publish project outputs without credentials or restricted competition material.
 
 ## Getting started
